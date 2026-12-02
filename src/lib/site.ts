@@ -15,7 +15,9 @@ export const PREVIEW_COOKIE = "vc_preview";
 export const COMING_SOON_PATH = "/coming-soon";
 
 export const SITE_NAME = "vaucherche.bg";
-export const SITE_URL = "https://vaucherche.bg";
+// The www host: Vercel serves the site there and 308s the bare domain to it,
+// so canonicals, the sitemap and share images point straight at it.
+export const SITE_URL = "https://www.vaucherche.bg";
 
 // Cache tag on every public-site Supabase read (src/lib/supabase/public.ts).
 // Admin writes revalidate it so a publish shows up immediately instead of
