@@ -184,10 +184,11 @@ shop count (about 19,974) with its query time in the header.
    browse, a category, a shop page, a "Купи от" click, search.
 4. Set `SITE_LAUNCHED=true` (Production) and redeploy. `/coming-soon` then
    redirects to `/`.
-5. Point `vaucherche.bg` at the project (Settings → Domains). Canonical URLs,
-   Open Graph and the sitemap already use `https://vaucherche.bg`.
+5. Point the domain at the project (Settings → Domains): `www.vaucherche.bg`
+   serves the site and `vaucherche.bg` redirects to it. Canonical URLs, Open
+   Graph and the sitemap use `https://www.vaucherche.bg` (`SITE_URL`).
 6. Google Search Console: add the domain, submit
-   `https://vaucherche.bg/sitemap.xml` (empty before launch, every published
+   `https://www.vaucherche.bg/sitemap.xml` (empty before launch, every published
    shop after).
 7. Optional: set `CONTACT_EMAIL` in `src/lib/site.ts` to show it in the
    footer.
